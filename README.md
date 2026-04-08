@@ -16,7 +16,11 @@ The project combines:
 
 The app form and prediction output:
 
-![CureQuest UI Preview](docs/images/ui-preview.png)
+demo video: https://drive.google.com/file/d/1dTWmYa70vUPUcUxVNynYCkqhWgVfIeni/view?usp=sharing
+demo screenshots:
+https://drive.google.com/file/d/1SxnPNzuQ1X4V34Z4sjQWQOGjidfHIQwd/view?usp=sharing
+https://drive.google.com/file/d/1PbWWqgKDBDorh525uecKaGZD21FGSoCeR_/view?usp=sharing
+
 
 Note: place your screenshot file at docs/images/ui-preview.png to render this image on GitHub.
 
