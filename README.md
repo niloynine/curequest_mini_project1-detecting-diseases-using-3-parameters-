@@ -1,0 +1,1 @@
+# curequest_mini_project1-detecting-diseases-using-3-parameters-
